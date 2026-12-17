@@ -6,7 +6,7 @@ TextMesh Pro whole-label transitions, motion and composable glyph effects. TextE
 
 ## Requirements
 
-Use Unity 6000.7.0f1 or newer, Odin Inspector, TMP Essential Resources, `com.riseon.transition@2.0.0`, `com.riseon.core@8.0.0`, `com.unity.ugui@2.7.0` and `com.unity.splines@2.8.4`. This source preparation is not a registry publication.
+Use Unity 6000.7.0f1 or newer, Odin Inspector, TMP Essential Resources, `com.riseon.transition@2.0.0`, `com.riseon.core@8.0.0`, `com.unity.ugui@2.7.0` and `com.unity.splines@2.8.4`.
 
 ## Contents
 
@@ -28,7 +28,7 @@ Use Unity 6000.7.0f1 or newer, Odin Inspector, TMP Essential Resources, `com.ris
 Install from `https://github.com/riseongamestudio/TextEffect.git` or copy the package folder into `Packages/com.riseon.texteffect` with `file:com.riseon.texteffect`; Unity resolves the declared dependencies.
 <!-- /riseon:self-install -->
 
-Configure the RiseOn registry at `https://upm.riseongamestudio.com` for `com.riseon` dependencies. Odin is a licensed Asset Store prerequisite. Package 1.0.0 and its renamed dependencies must be released before registry installation is available.
+Configure the RiseOn registry at `https://upm.riseongamestudio.com` for `com.riseon` dependencies. Odin is a licensed Asset Store prerequisite.
 
 ## Quick start
 
