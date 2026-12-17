@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.1] - 2026-12-18
+
+- Use Transition 2.0.1 and remove the obsolete Unity UGUI package dependency; Unity 6000.7 supplies the UI module.
+
+
 ## [1.0.0] - 2026-12-18
 
 - Keep supplementary Unicode combining marks in their base glyph cluster and preserve short-spline tangent extrapolation.
