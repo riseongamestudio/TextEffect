@@ -1,0 +1,26 @@
+{
+  "name": "RiseOn.TextEffect.Editor.Tests",
+  "rootNamespace": "RiseOn.TextEffect.Editor.Tests",
+  "references": [
+    "RiseOn.TextEffect",
+    "RiseOn.Transition",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "UnityEditor.TestRunner",
+    "UnityEngine.TestRunner",
+    "Unity.Splines",
+    "Unity.Mathematics"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS",
+    "ODIN_INSPECTOR"
+  ]
+}

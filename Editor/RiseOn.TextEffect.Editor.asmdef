@@ -1,0 +1,14 @@
+{
+  "name": "RiseOn.TextEffect.Editor",
+  "rootNamespace": "RiseOn.TextEffect.Editor",
+  "references": [
+    "RiseOn.TextEffect",
+    "RiseOn.Core.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "defineConstraints": [
+    "ODIN_INSPECTOR"
+  ]
+}

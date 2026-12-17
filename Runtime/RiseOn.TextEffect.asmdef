@@ -1,0 +1,15 @@
+{
+  "name": "RiseOn.TextEffect",
+  "rootNamespace": "RiseOn.TextEffect",
+  "references": [
+    "RiseOn.Transition",
+    "RiseOn.Core",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "Unity.Splines",
+    "Unity.Mathematics"
+  ],
+  "defineConstraints": [
+    "ODIN_INSPECTOR"
+  ]
+}
