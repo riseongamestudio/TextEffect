@@ -1,4 +1,4 @@
-## [1.0.9] - 2026-12-18
+## [1.0.11] - 2026-12-18
 
 - Release the registry-valid TextEffect package with the Odin 4.1 gate and no obsolete UGUI dependency.
 
