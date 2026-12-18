@@ -1,3 +1,7 @@
+## [1.0.8] - 2026-12-18
+
+- Remove the obsolete Unity UGUI package dependency. Unity 6000.7 supplies the UI module.
+
 ## [1.0.7] - 2026-12-18
 
 - Release with the exclusive `ODIN_INSPECTOR_4_1` gate and current UPM validation.
