@@ -1,3 +1,7 @@
+## [1.0.4] - 2026-12-18
+
+- Publish with the corrected Odin 4.1 release tooling and the exclusive `ODIN_INSPECTOR_4_1` gate.
+
 # Changelog
 
 
