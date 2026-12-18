@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.2] - 2026-12-18
+
+- Require the licensed Odin Inspector 4.1 symbol `ODIN_INSPECTOR_4_1` exclusively.
+
 ## [1.0.0] - 2026-12-18
 
 - Keep supplementary Unicode combining marks in their base glyph cluster and preserve short-spline tangent extrapolation.
@@ -11,4 +15,3 @@
 - Add caller-driven TextMesh Pro label transitions and nested glyph-effect markup.
 - Support an owned presentation lease for localized or shaped text.
 - Keep UI layout, queues, placement and label pooling in the consuming UI package.
-
