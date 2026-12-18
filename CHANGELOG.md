@@ -1,6 +1,6 @@
 ## [1.0.8] - 2026-12-18
 
-- Remove the obsolete Unity UGUI package dependency. Unity 6000.7 supplies the UI module.
+- Use Transition 2.0.1, whose Unity 6.7 dependency closure no longer requests the obsolete UGUI package.
 
 ## [1.0.7] - 2026-12-18
 

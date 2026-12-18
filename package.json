@@ -9,7 +9,7 @@
     "name": "RiseOn"
   },
   "dependencies": {
-    "com.riseon.transition": "2.0.0",
+    "com.riseon.transition": "2.0.1",
     "com.riseon.core": "8.0.0",
     "com.unity.splines": "2.8.4"
   },

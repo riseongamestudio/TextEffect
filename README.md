@@ -6,7 +6,7 @@ TextMesh Pro whole-label transitions, motion and composable glyph effects. TextE
 
 ## Requirements
 
-Use Unity 6000.7.0f1 or newer, Odin Inspector, TMP Essential Resources, `com.riseon.transition@2.0.0`, `com.riseon.core@8.0.0`, `com.unity.splines@2.8.4`.
+Use Unity 6000.7.0f1 or newer, Odin Inspector, TMP Essential Resources, `com.riseon.transition@2.0.1`, `com.riseon.core@8.0.0`, `com.unity.splines@2.8.4`.
 
 ## Contents
 
