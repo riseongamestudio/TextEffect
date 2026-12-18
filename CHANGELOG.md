@@ -1,3 +1,7 @@
+## [1.0.9] - 2026-12-18
+
+- Release the registry-valid TextEffect package with the Odin 4.1 gate and no obsolete UGUI dependency.
+
 ## [1.0.8] - 2026-12-18
 
 - Remove the obsolete Unity UGUI package dependency. Unity 6000.7 supplies the UI module.

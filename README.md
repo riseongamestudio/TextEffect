@@ -6,7 +6,7 @@ TextMesh Pro whole-label transitions, motion and composable glyph effects. TextE
 
 ## Requirements
 
-Use Unity 6000.7.0f1 or newer, Odin Inspector, TMP Essential Resources, `com.riseon.transition@2.0.0`, `com.riseon.core@8.0.0`, `com.unity.splines@2.8.4`.
+Use Unity 6000.7.0f1 or newer, Odin Inspector, TMP Essential Resources, `com.riseon.transition@2.0.1`, `com.riseon.core@8.0.0`, `com.unity.splines@2.8.4`.
 
 ## Contents
 
@@ -24,7 +24,7 @@ Use Unity 6000.7.0f1 or newer, Odin Inspector, TMP Essential Resources, `com.ris
 ## Installation
 
 <!-- riseon:self-install -->
-"com.riseon.texteffect": "1.0.8"
+"com.riseon.texteffect": "1.0.9"
 Install from `https://github.com/riseongamestudio/TextEffect.git` or copy the package folder into `Packages/com.riseon.texteffect` with `file:com.riseon.texteffect`; Unity resolves the declared dependencies.
 <!-- /riseon:self-install -->
 
@@ -96,7 +96,7 @@ The separate RiseOn UI package may compose TextEffect runs for FloatText. UI own
 
 ## Validation and release
 
-Run `python tools/riseon.py check --all` from this Git repository. The launcher verifies the exact tooling commit and digest in `riseon-tooling.json`. Unity EditMode coverage lives in `Tests/Editor`; source packaging checks do not establish runtime or visual acceptance. Use the official release CLI and dependency ordering before publishing version 1.0.4.
+Run `python tools/riseon.py check --all` from this Git repository. The launcher verifies the exact tooling commit and digest in `riseon-tooling.json`. Unity EditMode coverage lives in `Tests/Editor`; source packaging checks do not establish runtime or visual acceptance. Use the official release CLI and dependency ordering before publishing version 1.0.9.
 
 ## Failure handling
 
