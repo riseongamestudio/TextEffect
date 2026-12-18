@@ -1,4 +1,4 @@
-## [1.0.8] - 2026-12-18
+## [1.0.9] - 2026-12-18
 
 - Use Transition 2.0.1, whose Unity 6.7 dependency closure no longer requests the obsolete UGUI package.
 

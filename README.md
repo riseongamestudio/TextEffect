@@ -24,7 +24,7 @@ Use Unity 6000.7.0f1 or newer, Odin Inspector, TMP Essential Resources, `com.ris
 ## Installation
 
 <!-- riseon:self-install -->
-"com.riseon.texteffect": "1.0.8"
+"com.riseon.texteffect": "1.0.9"
 Install from `https://github.com/riseongamestudio/TextEffect.git` or copy the package folder into `Packages/com.riseon.texteffect` with `file:com.riseon.texteffect`; Unity resolves the declared dependencies.
 <!-- /riseon:self-install -->
 
