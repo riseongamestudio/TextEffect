@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 2,
+  "toolingRevision": 1,
+  "source": "lint",
+  "ok": true,
+  "exitCode": 0,
+  "networkChecked": true,
+  "sections": {
+    "raw-ref": {
+      "schemaVersion": 1,
+      "toolingRevision": 1,
+      "source": "raw-ref",
+      "ok": true,
+      "exitCode": 0,
+      "networkChecked": true,
+      "packages": [
+        {
+          "name": "com.riseon.texteffect",
+          "version": "1.0.9",
+          "path": "."
+        }
+      ],
+      "diagnostics": [
+        {
+          "code": "R_PUBLIC_API",
+          "path": "Runtime/EffectMarkup.cs",
+          "message": "Record consumers or intended extension contract for public types",
+          "severity": "review",
+          "line": 39,
+          "byte_offset": null
+        },
+        {
+          "code": "R_FAILURE",
+          "path": "Runtime/TextEffectRun.cs",
+          "message": "Review error handling/timeouts and failure table",
+          "severity": "review",
+          "line": 99,
+          "byte_offset": null
+        },
+        {
+          "code": "R_PUBLIC_API",
+          "path": "Runtime/TextEffectStyle.cs",
+          "message": "Record consumers or intended extension contract for public types",
+          "severity": "review",
+          "line": 14,
+          "byte_offset": null
+        },
+        {
+          "code": "R_PUBLIC_API",
+          "path": "Runtime/TextOnPath.cs",
+          "message": "Record consumers or intended extension contract for public types",
+          "severity": "review",
+          "line": 11,
+          "byte_offset": null
+        }
+      ]
+    },
+    "worktree": {
+      "schemaVersion": 1,
+      "toolingRevision": 1,
+      "source": "worktree",
+      "ok": true,
+      "exitCode": 0,
+      "networkChecked": false,
+      "packages": [
+        {
+          "name": "com.riseon.texteffect",
+          "version": "1.0.9",
+          "path": "."
+        }
+      ],
+      "diagnostics": [
+        {
+          "code": "R_PUBLIC_API",
+          "path": "Runtime/EffectMarkup.cs",
+          "message": "Record consumers or intended extension contract for public types",
+          "severity": "review",
+          "line": 39,
+          "byte_offset": null
+        },
+        {
+          "code": "R_FAILURE",
+          "path": "Runtime/TextEffectRun.cs",
+          "message": "Review error handling/timeouts and failure table",
+          "severity": "review",
+          "line": 99,
+          "byte_offset": null
+        },
+        {
+          "code": "R_PUBLIC_API",
+          "path": "Runtime/TextEffectStyle.cs",
+          "message": "Record consumers or intended extension contract for public types",
+          "severity": "review",
+          "line": 14,
+          "byte_offset": null
+        },
+        {
+          "code": "R_PUBLIC_API",
+          "path": "Runtime/TextOnPath.cs",
+          "message": "Record consumers or intended extension contract for public types",
+          "severity": "review",
+          "line": 11,
+          "byte_offset": null
+        },
+        {
+          "code": "R_DEP_OFFLINE",
+          "path": "package.json",
+          "message": "Registry dependency closure was not checked; release requires online verification",
+          "severity": "review",
+          "line": 1,
+          "byte_offset": null
+        }
+      ]
+    },
+    "workflow-coverage": {
+      "schemaVersion": 1,
+      "toolingRevision": 1,
+      "source": "workflow-coverage",
+      "ok": true,
+      "exitCode": 0,
+      "networkChecked": false,
+      "packages": [],
+      "diagnostics": []
+    },
+    "analyzer-declarations": {
+      "schemaVersion": 1,
+      "toolingRevision": 1,
+      "source": "analyzer-declarations",
+      "ok": true,
+      "exitCode": 0,
+      "networkChecked": false,
+      "packages": [],
+      "diagnostics": []
+    }
+  },
+  "diagnostics": [
+    {
+      "code": "R_PUBLIC_API",
+      "path": "Runtime/EffectMarkup.cs",
+      "message": "Record consumers or intended extension contract for public types",
+      "severity": "review",
+      "line": 39,
+      "byte_offset": null
+    },
+    {
+      "code": "R_FAILURE",
+      "path": "Runtime/TextEffectRun.cs",
+      "message": "Review error handling/timeouts and failure table",
+      "severity": "review",
+      "line": 99,
+      "byte_offset": null
+    },
+    {
+      "code": "R_PUBLIC_API",
+      "path": "Runtime/TextEffectStyle.cs",
+      "message": "Record consumers or intended extension contract for public types",
+      "severity": "review",
+      "line": 14,
+      "byte_offset": null
+    },
+    {
+      "code": "R_PUBLIC_API",
+      "path": "Runtime/TextOnPath.cs",
+      "message": "Record consumers or intended extension contract for public types",
+      "severity": "review",
+      "line": 11,
+      "byte_offset": null
+    },
+    {
+      "code": "R_PUBLIC_API",
+      "path": "Runtime/EffectMarkup.cs",
+      "message": "Record consumers or intended extension contract for public types",
+      "severity": "review",
+      "line": 39,
+      "byte_offset": null
+    },
+    {
+      "code": "R_FAILURE",
+      "path": "Runtime/TextEffectRun.cs",
+      "message": "Review error handling/timeouts and failure table",
+      "severity": "review",
+      "line": 99,
+      "byte_offset": null
+    },
+    {
+      "code": "R_PUBLIC_API",
+      "path": "Runtime/TextEffectStyle.cs",
+      "message": "Record consumers or intended extension contract for public types",
+      "severity": "review",
+      "line": 14,
+      "byte_offset": null
+    },
+    {
+      "code": "R_PUBLIC_API",
+      "path": "Runtime/TextOnPath.cs",
+      "message": "Record consumers or intended extension contract for public types",
+      "severity": "review",
+      "line": 11,
+      "byte_offset": null
+    },
+    {
+      "code": "R_DEP_OFFLINE",
+      "path": "package.json",
+      "message": "Registry dependency closure was not checked; release requires online verification",
+      "severity": "review",
+      "line": 1,
+      "byte_offset": null
+    }
+  ]
+}
