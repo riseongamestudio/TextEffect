@@ -1,5 +1,10 @@
 # Changelog
 
+
+## [1.0.3] - 2026-12-18
+
+- Release the exclusive `ODIN_INSPECTOR_4_1` gate using the corrected UPM tooling.
+
 ## [1.0.2] - 2026-12-18
 
 - Require the licensed Odin Inspector 4.1 symbol `ODIN_INSPECTOR_4_1` exclusively.
