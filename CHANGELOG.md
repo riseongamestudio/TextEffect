@@ -1,4 +1,6 @@
-## [1.0.9] - 2026-12-18
+## [1.0.12] - 2026-12-19
+
+- Publish the Odin Inspector 4.1 gate with the Unity 6000.7 dependency closure.
 
 - Use Transition 2.0.1, whose Unity 6.7 dependency closure no longer requests the obsolete UGUI package.
 
