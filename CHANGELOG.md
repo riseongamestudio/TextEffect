@@ -1,4 +1,4 @@
-## [1.0.12] - 2026-12-19
+## [1.0.14] - 2026-12-19
 
 - Publish the Odin Inspector 4.1 gate with the Unity 6000.7 dependency closure.
 
